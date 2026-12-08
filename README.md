@@ -61,9 +61,13 @@ REST APIs • Software architecture • Design principles • Agile / Scrum
 | Regulatory & Compliance Q&A | Hybrid RAG, dense retrieval, BM25, cross-encoder reranking |
 | Telecom Customer Retention | Churn prediction and machine learning |
 
-## 04 / CONTRIBUTION ARCADE
+## 04 / PAC-MAN CONTRIBUTION ARCADE
 
-![Contribution snake](https://raw.githubusercontent.com/datarishavrathore/datarishavrathore/output/github-contribution-grid-snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/datarishavrathore/datarishavrathore/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/datarishavrathore/datarishavrathore/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution arcade" src="https://raw.githubusercontent.com/datarishavrathore/datarishavrathore/output/pacman-contribution-graph.svg">
+</picture>
 
 ## ◈ CONTRIBUTION ACTIVITY
 
