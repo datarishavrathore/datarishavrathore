@@ -29,14 +29,13 @@ AI/ML engineer focused on retrieval-augmented generation, intelligent search, NL
 
 ## ◈ CONTRIBUTION ACTIVITY
 
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=datarishavrathore&bg_color=071411&color=24e6a0&line=24e6a0&point=ffffff&hide_border=true)
+[View live GitHub contributions and activity](https://github.com/datarishavrathore#js-contribution-activity)
 
 ## ◈ PROFILE SIGNAL
 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=datarishavrathore&show_icons=true&bg_color=071411&title_color=24e6a0&text_color=24e6a0&icon_color=24e6a0&hide_border=true" alt="GitHub statistics"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=datarishavrathore&layout=compact&bg_color=071411&title_color=24e6a0&text_color=24e6a0&hide_border=true" alt="Language usage"/>
-</div>
+![Engineering dashboard](assets/profile-signal.svg)
+
+[Explore repositories and languages](https://github.com/datarishavrathore?tab=repositories)
 
 <div align="center">
 
