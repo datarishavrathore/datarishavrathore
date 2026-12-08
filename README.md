@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="assets/scanner.svg" width="100%" alt="Rishav Rathore AI engineering scanner"/>
+<img src="assets/matrix-hero.svg" width="100%" alt="Rishav Rathore animated Matrix identity"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=24E6A0&center=true&vCenter=true&width=650&lines=AI+%2F+ML+Engineer;Building+Hybrid+RAG+Systems;Generative+AI+%7C+LLMs+%7C+NLP" alt="Animated introduction"/>
 
 </div>
 
-## ◈ SYSTEM / PROFILE
+## 01 / SYSTEM PROFILE
 
 AI/ML engineer focused on retrieval-augmented generation, intelligent search, NLP and machine learning.
 
-## ◈ TECH STACK
+## 02 / TECHNOLOGY ARSENAL
 
 ### Generative AI & NLP
 
@@ -54,14 +54,14 @@ ETL • EDA
 
 REST APIs • Software architecture • Design principles • Agile / Scrum
 
-## ◈ PROJECT / INTELLIGENCE
+## 03 / PROJECT INTELLIGENCE
 
 | Project | Focus |
 |---|---|
 | Regulatory & Compliance Q&A | Hybrid RAG, dense retrieval, BM25, cross-encoder reranking |
 | Telecom Customer Retention | Churn prediction and machine learning |
 
-## ◈ CONTRIBUTION SNAKE
+## 04 / CONTRIBUTION ARCADE
 
 ![Contribution snake](https://raw.githubusercontent.com/datarishavrathore/datarishavrathore/output/github-contribution-grid-snake.svg)
 
